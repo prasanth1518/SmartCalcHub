@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>SmartCalcHub | Free Online Calculators</title>
+
+    <meta name="description" content="Calculate BMI, EMI, SIP, GST, percentages, age, discounts and compound interest with free, easy-to-use online calculators.">
+
+    <meta name="robots" content="index, follow">
+
+    <meta name="theme-color" content="#2563eb">
+
+    <link rel="canonical" href="https://prasanth1518.github.io/SmartCalcHub/">
+
+    <!-- Open Graph: Social Media Sharing -->
+    <meta property="og:title" content="SmartCalcHub - Free Online Calculators">
+    <meta property="og:description" content="Simple, free calculators for finance, health, education and everyday use.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://prasanth1518.github.io/SmartCalcHub/">
+    <meta property="og:site_name" content="SmartCalcHub">
+
+    <!-- Twitter / X Sharing -->
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="SmartCalcHub - Free Online Calculators">
+    <meta name="twitter:description" content="Use free online calculators for BMI, EMI, SIP, GST, discounts and more.">
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="header">
+        <a class="logo" href="index.html">
+            SmartCalc<span>Hub</span>
+        </a>
+
+        <nav>
+            <a href="#calculators">Calculators</a>
+            <a href="about.html">About</a>
+
+            <button id="languageBtn" class="lang-btn">
+                தமிழ்
+            </button>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+
+        <!-- Hero Section -->
+        <section class="hero">
+
+            <p class="eyebrow"
+               data-en="FREE ONLINE TOOLS"
+               data-ta="இலவச ஆன்லைன் கருவிகள்">
+                FREE ONLINE TOOLS
+            </p>
+
+            <h1 data-en="Calculate Smarter. Live Better."
+                data-ta="சிறப்பாக கணக்கிடுங்கள். சிறப்பாக வாழுங்கள்.">
+                Calculate Smarter. Live Better.
+            </h1>
+
+            <p data-en="Simple and free calculators for your everyday needs."
+               data-ta="உங்கள் அன்றாட தேவைகளுக்கான எளிய இலவச கால்குலேட்டர்கள்.">
+                Simple and free calculators for your everyday needs.
+            </p>
+
+            <a href="#calculators" class="primary">
+                Explore Calculators
+            </a>
+
+        </section>
+
+        <!-- Calculator Section -->
+        <section id="calculators" class="section">
+
+            <div class="section-heading">
+
+                <h2 data-en="Our Calculators"
+                    data-ta="எங்கள் கால்குலேட்டர்கள்">
+                    Our Calculators
+                </h2>
+
+                <input
+                    id="search"
+                    type="search"
+                    placeholder="Search calculators..."
+                >
+
+            </div>
+
+            <!-- Calculator Grid -->
+            <div class="calculator-grid" id="calculatorGrid">
+
+                <button class="calc-card active" data-calc="bmi">
+                    ❤️ BMI Calculator
+                    <small>Health</small>
+                </button>
+
+                <button class="calc-card" data-calc="emi">
+                    🏦 EMI Calculator
+                    <small>Finance</small>
+                </button>
+
+                <button class="calc-card" data-calc="sip">
+                    📈 SIP Calculator
+                    <small>Finance</small>
+                </button>
+
+                <button class="calc-card" data-calc="percentage">
+                    🎓 Percentage Calculator
+                    <small>Education</small>
+                </button>
+
+                <button class="calc-card" data-calc="age">
+                    🎂 Age Calculator
+                    <small>Daily Use</small>
+                </button>
+
+                <button class="calc-card" data-calc="gst">
+                    🧾 GST Calculator
+            <small>Finance</small>
+                </button>
+
+                <button class="calc-card" data-calc="discount">
+                    🏷️ Discount Calculator
+                    <small>Shopping</small>
+                </button>
+
+                <button class="calc-card" data-calc="compound">
+                    💰 Compound Interest
+                    <small>Finance</small>
+                </button>
+
+            </div>
+        </section>
+
+        <!-- Calculator Tool -->
+        <section class="tool-section">
+
+            <div class="tool">
+
+                <h2 id="toolTitle">BMI Calculator</h2>
+
+                <p id="toolDescription">
+                    Calculate your Body Mass Index.
+                </p>
+
+                <div id="calculatorForm"></div>
+
+                <button id="calculateBtn" class="primary">
+                    Calculate
+                </button>
+
+                <div id="result" class="result" aria-live="polite"></div>
+
+            </div>
+
+        </section>
+
+        <!-- About Content -->
+        <section class="content-section">
+
+            <h2>Why use SmartCalcHub?</h2>
+
+            <p>
+                SmartCalcHub provides easy-to-use online calculators for
+                health, finance, education and daily life. Our goal is to
+                make everyday calculations simple and accessible on mobile
+                phones, tablets and computers.
+            </p>
+
+            <p>
+                All calculations run in your browser. Check the information
+                and assumptions shown with each calculator before making
+                important financial or health decisions.
+            </p>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+
+        <p>
+            © <span id="year"></span> SmartCalcHub. All rights reserved.
+        </p>
+
+        <div class="footer-links">
+
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+            <a href="privacy-policy.html">Privacy Policy</a>
+            <a href="terms.html">Terms</a>
+            <a href="disclaimer.html">Disclaimer</a>
+
+        </div>
+
+    </footer>
+
+</body>
+</html>

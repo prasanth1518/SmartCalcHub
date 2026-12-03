@@ -1,0 +1,5 @@
+
+User-agent: *
+Allow: /
+
+Sitemap: https://prasanth1518.github.io/SmartCalcHub/sitemap.xml
